@@ -71,16 +71,35 @@ Junior web developer, passionate about learning new things daily and always curi
     </tr>
   </tbody>
 </table>
-## 📊 GitHub Stats
 
-## 🧊Contribution Calendar
+<br/>
+
+## 📊 GitHub Stats
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/neagsom229-lang/neagsom229-lang/main/profile-3d-contrib/profile-night-rainbow.svg" width="100%" />
+<img src="https://streak-stats.demolab.com?user=neagsom229-lang&theme=radical&hide_border=true" alt="GitHub streak" />
 
 </div>
 
+### 🧊 Contribution Calendar
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/neagsom229-lang/neagsom229-lang/main/profile-3d-contrib/profile-night-rainbow.svg" alt="3D contribution calendar" width="100%" />
+
+</div>
+
+### 🐍 Contribution Snake
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/neagsom229-lang/neagsom229-lang/output/github-contribution-grid-snake-dark.svg" />
+  <img src="https://raw.githubusercontent.com/neagsom229-lang/neagsom229-lang/output/github-contribution-grid-snake.svg" alt="Contribution snake animation" width="100%" />
+</picture>
+
+</div>
 
 ## 📬 Let's Connect me
 
